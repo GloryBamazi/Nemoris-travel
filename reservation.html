@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8"/>
+		<title>Némoris 水中</title>
+		<link rel="icon" href="./images/logo.png" class="icon"/>
+		<link rel="stylesheet" href="./styles/reservation.css">
+		<link rel="stylesheet" href="./styles/navBar.css">
+		<link rel="stylesheet" href="./styles/footer.css">
+		
+		<link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon"/>
+		
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+		integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+		
+		<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+	</head>
+		
+		<body>
+			<nav class="navbar">
+					<ul class="navlist">
+
+						<!-- LEFT SIDE -->
+						<li class="nav-left-container">
+							<a href="./homePage.html">
+								<img src="./images/logo.png" alt="Nemoris Logo">
+							</a>
+						</li>
+						
+						<li class="nav-item">
+							<a href="reservation.html" class="active">Reservation</a>
+						</li>
+
+						<!-- RIGHT SIDE WITH SUBMENU -->
+						<li class="nav-item hasSubMenu">
+							<a href="homePage.html">Home</a>
+							<ul class="sub-menu">
+								<li><a href="./homePage.html#services">Our services</a></li>
+								<li><a href="./homePage.html#about">About Us</a></li>
+								<li><a href="./homePage.html#contact">Contact</a></li>
+							</ul>
+						</li>
+
+						<li class="nav-item">
+							<a href="nosVoyages.html">Our Travels</a>
+						</li>
+
+						<li class="nav-item">
+							<a href="gallery.html">Our Gallery</a>
+						</li>
+
+						<li class="nav-item">
+							<a href="info.html">About US</a>
+						</li>
+						
+					</ul>
+				</nav>
+			
+			
+			<div class="title">
+				<h1>Book Now</h1>
+				<p>Begin your Journey with us</p>
+			</div>
+			
+			
+			<div class="cards-wrapper">
+				<div class="cards-grid">
+					<div class="maincontainer">
+						<div class="flip-inner">
+							<div class="front">
+								<img src="./images/founderofNemoris.jpeg" alt="founder of Nemoris">
+								<h2>Coralia Aura</h2>
+							</div>
+								<div class="back">
+									<h2>Founder of Nemoris <br> <em>“Guardian of the First Passage”</em></h2>
+									<p>Born in 456 AD, Coralia Aura was the first explorer to discover Lemuria’s natural air-bubble barrier. Her deep connection with the sea allowed her to navigate currents that no human had ever crossed.
+									She founded Nemoris, originally a small circle of protectors dedicated to keeping Lemuria safe.
+									Her teachings remain the core of Nemoris today: respect the ocean, preserve harmony, and guide only those worthy of the journey.</p>
+								</div>
+						</div>
+					</div>
+						
+						<div class="maincontainer">
+							<div class="flip-inner">
+								<div class="front">
+									<img src="./images/alear.jpeg" alt="CEO of nemoris">
+									<h2> Alear Aethelred</h2>
+								</div>
+									<div class="back">
+										<h2>CEO of Nemoris <br> <em>“Vision shapes destiny.”</em></h2>
+										<p>Alear Aethelred is the visionary who transformed Nemoris from a secret guardianship into a modern agency offering carefully curated expeditions into Lumeria.
+										Known for his calm leadership and unique ability to sense transitions in underwater currents, he personally reviews every traveler before they enter the island.
+										His mission: to open Lemuria’s beauty to the world without ever compromising its ancient harmony.</p>
+									</div>
+							</div>
+						</div>
+							
+							<div class="maincontainer">
+								<div class="flip-inner">
+									<div class="front">
+										<img src="./images/HellouindeMenibus.jpg" alt="Mr. Hellouin">
+										<h2>Benjamin Hellouin De Menibus</h2>
+									</div>
+									<div class="back">
+										<h2>Project Supervisor<br><em>Guiding our creative exploration</em></h2>
+										<p>Professor Hellouin is the supervisor who entrusted us with bringing Nemoris to life.
+										Through his direction, encouragement, and critical thinking, this project grew from an idea into a fully imagined world.
+										His role was essential in shaping our vision, structure, and ability to blend creativity with storytelling.
+										</p>
+									</div>
+									</div>
+							</div>
+								
+								
+								<div class="maincontainer">
+									<div class="flip-inner">
+										<div class="front">
+											<img src="./images/madameCovas.jpg" alt="Mrs. Covas">
+											<h2>Caroline Covas</h2>
+										</div>
+										<div class="back">
+												<h2>Cultural Historian<br>Keeper of Lemuria’s ancient secrets</h2>
+												<p>Professor Covas serves as Nemoris’ official historical consultant.
+												Her deep expertise in ancient scripts, forgotten dialects, and Lemurian artifacts allows Nemoris to preserve the past while shaping the future.
+												She ensures that every expedition respects the traditions of those who built this hidden world centuries ago.</p>
+										</div>
+									</div>
+								</div>
+								
+								<div class="maincontainer">
+									<div class="flip-inner">
+									<div class="front">
+										<img src="./images/LyraNereida.jpeg" alt="Senior Guide">
+										<h2>Lyra Nereida</h2>
+									</div>
+										<div class="back">
+											<h2>Senior Guide<br>Expert in Lemurian Wildlife</h2>
+											<p>Lyra grew up on the borders of the Coral Forests, learning early how to read light, temperature, and subtle vibrations in the water.
+											Her expeditions are known for being both peaceful and breathtaking.
+											Guests often say she makes Lemuria feel alive, as if the island itself speaks through her guidance.</p>
+										</div>
+									</div>
+								</div>
+								
+								<div class="maincontainer">
+								<div class="flip-inner">
+									<div class="front">
+										<img src="./images/Kael.jpeg" alt="Marine Pilote">
+										<h2>Kael Ardent</h2>
+									</div>
+										<div class="back">
+											<h2>Marine Pilot <br>Navigates Lemuria’s waters with unmatched precision</h2>
+											<p>Kael has spent decades charting the hidden currents around Lemuria. His knowledge ensures safe and unforgettable underwater journeys. Guests trust him to reveal the island’s most secret corners.</p>
+										</div>
+								</div>
+								</div>
+							
+								<div class="maincontainer">
+								<div class="flip-inner">
+									<div class="front">
+										<img src="./images/Orion.jpeg"alt="Environmental Specialist">
+										<h2>Orion Vey</h2>
+									</div>
+										<div class="back">
+											<h2>Environmental Specialist<br>Protecting Lemuria’s delicate ecosystems</h2>
+											<p>Orion dedicates his life to studying and preserving Lemuria’s flora and fauna. He educates guests on conservation practices, helping travelers leave the island just as pristine as they found it.</p>
+										</div>
+								</div>
+								</div>
+								
+								<div class="maincontainer">
+									<div class="flip-inner">
+										<div class="front">
+											<img src="./images/CulturalHistorian.jpeg" alt="Cultural Historian">
+											<h2>Thalia Corwyn</h2>
+										</div>
+										<div class="back">
+											<h2>Expedition Leader<br>Guides adventurers through Lemuria’s mysteries</h2>
+											<p>Thalia specializes in the history and traditions of Lemuria. She brings the island’s stories to life through art, folklore, and guided tours of sacred underwater sites.</p>
+										</div>
+									</div>
+								</div>
+								
+								
+								<div class="maincontainer">
+									<div class="flip-inner">
+										<div class="front">
+											<img src="./images/AureliaVeyra.jpeg" alt="Chief Experience Planner">
+											<h2>Aurelia Veyra</h2>
+										</div>
+										<div class="back">
+											<h2>Chief Experience Planner<br>Curating bespoke journeys for the discerning traveler</h2>
+											<p>Thalia combines her love of exploration with careful planning. She’s known for daring treks through hidden lagoons and mystical caves, always keeping safety and wonder at the forefront.</p>
+										</div>
+									</div>
+								</div>
+								
+							</div>
+						</div>
+						
+						
+						<section class="hero">
+							<div class="container">
+								<div class="hero-content">
+									<h1>Find Your Perfect Match Trip</h1>
+									<p>Join thousands of happy people you find their perfect experience through our trusted service.</p>
+									<a href="#" class="btn-primary">Get Started</a>
+								</div>
+								<div class="hero-form">
+									<h3>Create Your Free Profile</h3>
+									<form id="signup-form">
+										<div class="form-group">
+											<input type="text" placeholder="Full Name" required>
+										</div>
+										<div class="form-group">
+											<select required>
+												<option value="" disabled selected>I am looking for</option>
+												<option value="Love">Love</option>
+												<option value="UniqueExperience">Unique Experience</option>
+												<option value="Relaxation">Relaxation</option>
+											</select>
+										</div>
+									<div class="form-group">
+											<select required>
+												<option value="" disabled selected>The employee who will welcome me</option>
+												<option value="Historian">Professor Covas</option>
+												<option value="SeniorGuide">Lyra Nereida</option>
+												<option value="MarinePilot">Kael Ardent</option>
+												<option value="EnvironementalSpecialist">Orion Vey</option>
+												<option value="HistorianCulture">Thalia Corwyn</option>
+												<option value="ExperiencePlaner">Aurelia Veyra</option>
+											</select>
+									</div>
+									<div class="form-group">
+										<input type="email" placeholder="Email" required>
+									</div>
+									<div class="form-group">
+										<input type="date" required>
+									</div>
+									<div class="form-group">
+										<input type="password" placeholder="Password" required>
+									</div>
+									<button type="submit" class="btn-primary">Register Now</button>
+									<p class="form-footer">By registering, you agree to our <a href="#">Terms & Conditions</a></p>
+								</form>
+							</div>
+						</div>
+					</section>
+					
+					<section class="map-contact">
+						<div class="container2">
+							<div id="map" class="map_"></div>
+							<div class="contact-info">
+								<h3>Contact Information</h3>
+								<div class="info-item">
+									<i class="fa-sharp fa-solid fa-location-dot"></i>
+									<p>123 Lumiere Luxe District, City</p>
+								</div>
+								<div class="info-item">
+									<i class="fa-solid fa-phone"></i>
+									<p>+1 (555) 123-4567</p>
+								</div>
+								<div class="info-item">
+									<i class="fa-solid fa-envelope"></i>
+									<p>info@lemuriaNumeris.com</p>
+								</div>
+								<div class="info-item">
+									<i class="fa-solid fa-clock"></i>
+									<p>Monday - Saturday: 9AM - 8PM<br>Sunday: 10AM - 5PM</p>
+								</div>
+								<div class="social-links">
+									<a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+									<a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+									<a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+								</div>
+							</div>
+						</div>
+					</section>
+					
+				
+					
+					
+			<footer>
+			<div class="containerBis">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="./homePage.html"><img src="images/logo.png" alt="Némoris Logo"></a>
+                    <img src="images/logo-iutorsay.png" alt="IUT Logo" class="IUTOrsay">
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="homePage.html">Home</a></li>
+                        <li><a href="reservation.html">Reservation</a></li>
+                        <li><a href="nosVoyages.html">Our Travels</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="info.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Bamazi Glory</a></li>
+                        <li><a href="#">Oukil Celia</a></li>
+                        <li><a href="#">Benjamin Hellouin De Menibus</a></li>
+                        <li><a href="#">Caroline Covas</a></li>
+                        <li><a href="./Rapport.pdf">Our Report</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Begin your Journey</h4>
+                    <form id="newsletterForm">
+                        <input type="email" placeholder="Your Email" required >
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 456 Nemoris your travel Agency. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+		</footer>
+							
+							
+							
+		<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+		
+		
+		<script>
+				 // Creating map options
+				var mapOptions = {
+					center:[-49.332, 69.071],
+					zoom:3
+				}
+
+
+				var map = new L.map('map' , mapOptions);
+
+				var layer = L.tileLayer(
+			'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+			{
+				attribution: 'Tiles © Esri',
+				maxZoom: 19
+			}
+		);
+
+
+			map.addLayer(layer);
+
+
+
+
+				var customIcon = {
+					iconUrl:"./images/earth.png",
+					iconSize:[40,40]
+				}
+
+				var myIcon = L.icon(customIcon);
+
+
+				var iconOptions = {
+					title:"Nemoris",
+					draggable:false,
+					icon:myIcon
+				}
+
+
+				var marker = new L.Marker([-49.332, 69.071], iconOptions);
+				marker.addTo(map);
+
+
+				marker.bindPopup("Here is Lumeria Island").openPopup();
+
+		</script>
+	</body>
+</html>

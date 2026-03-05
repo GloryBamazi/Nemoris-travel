@@ -1,0 +1,147 @@
+@charset "UTF-8";
+
+body{
+	margin:0;
+	font-family:sans-serif;
+	background:url(../images/theTop.jpg) no-repeat center fixed;
+	color:white;
+	background-size:cover;
+	padding:2em;
+}
+
+body::before{
+	content:'';
+	background:rgba(0, 0, 0, 7);
+	position:absolute;
+	top:0;
+	left:0;
+	width:100%;
+	height:100%;
+	z-index:-1;
+	opacity:0.6;
+	position:fixed;
+}
+
+
+
+/*------------------------------titles------------------------------*/
+
+@font-face {
+  font-family: 'Majestic';
+  src: url("./font/RuntimeRegular-m2Odx.otf") format("truetype");
+  font-weight: 400;
+}
+
+
+.title h1{
+	font-family: "Majestic", serif;
+	color:#4AA3A2;
+	font-weight:bold;
+	text-decoration:underline;
+	font-size:80px;
+	text-align:center;
+}
+
+.title{
+	margin-top:10px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center; 
+	background-image: url(../images/blanc.jpg);
+	opacity: 0.8;
+	width:100%;
+	height:20rem;
+	background-repeat:no-repeat;
+	background-size:cover;
+}
+
+
+/*-----------------------------------------------------Form-----------------------------------*/
+
+main form{
+	position:relative;
+	margin-top:2rem;
+	padding:2rem;
+	background:rgb(0, 0, 0, 0.3);
+	border:5px solid black;
+	border-image: linear-gradient(to right, #5C5792, #BE9CC7, #E3BAD5, #5FACD3, #A9CEF4) 1;
+}
+
+main form input, main form select{
+	display:inline-block;
+	width:80%;
+	margin-bottom:1rem;
+}
+
+#knowUs{
+	background-color:#FFFFFF;
+	margin-top:2rem;
+	margin-bottom:2rem;
+	color:#7C9ACC;
+}
+
+main form label{
+	display:inline-block;
+	width:40%;
+	font-weight:bold;
+	color:#7C9ACC;
+}
+
+input[type=submit]{
+	width:auto;
+	height:8%;
+	border-radius:50px;
+	position:absolute;
+	bottom:10px;
+	right:10px;
+	background-color:#5C5792;
+	color:#DC98BD;
+	transition: 0.2s all ease;
+}
+
+main form fieldset{
+	border:2px solid #7C9ACC;
+	border-image: linear-gradient(to right, #5C5792, #BE9CC7, #E3BAD5, #5FACD3, #A9CEF4) 1;
+}
+
+main form fieldset legend{
+	color:#7C9ACC;
+	font-weight:bold;
+	
+}
+
+main form fieldset label{
+	color:#7C9ACC;
+	margin-top:0;
+	margin-left : 0;
+	width : 90%;
+	
+}
+
+main form fieldset input{
+	width : 5%;
+	margin-left : 0;
+}
+
+input[type=submit]:hover{
+	background-color:#DC98BD;
+	color:#5C5792;
+	transition: 2s all ease;
+}
+
+.footer-links ul li{
+	color:#A9CEF4;
+	list-style:none;
+}
+
+
+
+/*---------------------------Media Query -----------------------*/
+
+@media(max-width: 460px){
+	
+	.title h1{
+		font-size:60px;
+	}
+	
+}

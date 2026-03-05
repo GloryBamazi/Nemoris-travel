@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8"/>
+		<title>Némoris 水中</title>
+		<link rel="icon" href="./images/voyage-daffaires.png" class="icon"/>
+		<link rel="stylesheet" href="./styles/login.css">
+		<link rel="stylesheet" href="./styles/footer.css">
+		
+		<link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon"/>
+	</head>
+	<body>
+			<header>
+				<div class="title">
+					<h1>NEMORIS</h1>
+				</div>
+			</header>
+			
+			<main>
+				<form action="./homePage.html" method="GET">
+					<label for="mail">Email</label>
+					<input id="mail" name="email" type="email" required placeholder="Enter your email"/>
+					<label for="mdp">password</label>
+					<input id="mdp" name="passwd" type="password" required placeholder="******" title="Must begin with a least one capital letter, followed alphanumeric characters, underscores, and number(s)." pattern="[A-Z]+\w+\d+"/>
+					
+					<fieldset>
+						<legend>Gender</legend>
+						<input id="female" name="Genre" type="radio" value="female"/>
+						<label for="female">Female</label>
+						<input id="male" name="Genre" type="radio" value="male"/>
+						<label for="male">Male</label>
+					</fieldset>
+					
+					<select id="knowUs" name="howDoYouKnowUs">
+						<option value="Insta">Instagram</option>
+						<option value="Facebook">Facebook</option>
+						<option value="YT">Youtube</option>
+						<option value="Tiktok">TikTok</option>
+						<option value="Publicities">PUB</option>
+						<option value="people">People you know</option>
+						<option value="Else">Else</option>
+					</select>
+					
+					<input type="submit" value="access the website >"/>
+				</form>
+			</main>
+			
+		
+
+		<footer>
+			<div class="containerBis">
+				<div class="footer-content">
+					<div class="footer-logo">
+						<a href="./homePage.html"><img src="images/logo.png" alt="Némoris Logo"></a>
+						<img src="images/logo-iutorsay.png" alt="IUT Logo" class="IUTOrsay">
+					</div>
+					<div class="footer-links">
+						<h4>Quick Links</h4>
+						<ul>
+							<li>Home</li>
+							<li>Reservation</li>
+							<li>Our Travels</li>
+							<li>Gallery</li>
+							<li>Contact</li>
+						</ul>
+					</div>
+					<div class="footer-services">
+						<h4>Services</h4>
+						<ul>
+							<li><a href="#">Bamazi Glory</a></li>
+							<li><a href="#">Oukil Celia</a></li>
+							<li><a href="#">Benjamin Hellouin De Menibus</a></li>
+							<li><a href="#">Caroline Covas</a></li>
+							<li><a href="./Rapport.pdf">Our Report</a></li>
+						</ul>
+					</div>
+					<div class="footer-newsletter">
+						<h4>Begin your Journey</h4>
+						<form id="newsletterForm">
+							<input type="email" placeholder="Your Email" required >
+							<button type="submit">Subscribe</button>
+						</form>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					<p>&copy; 456 Nemoris your travel Agency. All rights reserved.</p>
+					<div class="legal-links">
+						<a href="#">Privacy Policy</a>
+						<a href="#">Terms of Service</a>
+					</div>
+				</div>
+			</div>
+		</footer>	
+			
+	</body>
+</html>

@@ -1,0 +1,186 @@
+@charset "UTF-8";
+
+body{
+	margin:0;
+	font-family:sans-serif;
+	background:url(../images/theTop.jpg) no-repeat center fixed;
+	color:white;
+	background-size:cover;
+	padding:2em;
+}
+
+body::before{
+	content:'';
+	background:rgba(0, 0, 0, 0.4);
+	position:absolute;
+	top:0;
+	left:0;
+	width:100%;
+	height:100%;
+	z-index:-1;
+	opacity:0.6;
+	position:fixed;
+}
+
+*{
+	margin:0;
+	padding:0;
+}
+
+
+@font-face {
+  font-family: 'Majestic';
+  src: url("./font/RuntimeRegular-m2Odx.otf") format("truetype");
+  font-weight: 400;
+}
+
+/*----------------------------------Title-------------------------*/
+.title h1{
+	font-family: "Majestic", serif;
+	color:#7C9ACC;
+	font-weight:bold;
+	text-decoration:underline;
+	font-size:80px;
+	text-align:center;
+}
+
+.title{
+	margin-top:10px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center; 
+	background-image: url(../images/blanc.jpg);
+	opacity: 0.8;
+	width:100%;
+	height:15rem;
+	background-repeat:no-repeat;
+	background-size:cover;
+}
+
+h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+.container1{
+	padding:1rem;
+	margin:2rem;
+	display:flex;
+	flex-wrap:wrap;
+	gap:1rem;
+	align-content:baseline;
+	align-items:center;
+	justify-content:space-evenly;
+	background-color:white;
+	border-radius:5%;
+	background:#7C9ACC;
+	
+}
+
+.container1 img{
+	border-radius:10px;
+	width: 300px;  
+	height: 200px; 
+	object-fit: cover; 
+	transition:1s ease;
+}
+
+
+/*--------------------------------About Us section----------------------------*/
+
+.about-section {
+	margin-top:20px;
+    padding: 100px 0;
+    background-color: #FFFFFF;
+	opacity:0.91;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-content h2 {
+    margin-bottom: 30px;
+	color:#CAEBFF;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+    color: #666666;
+}
+
+
+/*---------------------------carousel-----------------------------*/
+.card{
+	width:50%;
+	height:auto;
+	padding:1rem;
+	border-radius:2rem;
+	align-content:center;
+	flex:0 0 5rem;
+}
+
+.card img {
+	margin-top:0;
+    width: auto;      
+    height: 25rem;  
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+
+.group{
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	gap:1rem;
+	animation:spin 80s infinite linear;
+	padding-right: 1rem;
+}
+
+.carousel{
+	/* margin:50px auto; */
+	width:99%;
+	height:auto;
+	border:5px solid white;
+	background:rgba(202, 235, 255, 0.8);
+	display:flex;
+	overflow: hidden;
+	overflow-x: hidden;
+}
+
+.carousel::-webkit-scrollbar{
+	display:none;
+}
+
+
+@keyframes spin{
+	from {translate:0;}
+	to {translate:-100%}
+}
+
+
+
+/*---------------------------Media Query -----------------------*/
+
+
+@media(max-width: 460px){
+	
+	.title h1{
+		font-size:60px;
+	}
+	
+}

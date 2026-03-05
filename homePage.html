@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8"/>
+		<title>Némoris 水中</title>
+		<link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon"/>
+		<link rel="stylesheet" href="./styles/homePage.css">	
+		<link rel="stylesheet" href="./styles/navBar.css">
+		<link rel="stylesheet" href="./styles/footer.css">
+		
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+		integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+		crossorigin="anonymous" referrerpolicy="no-referrer" >
+	</head>
+	<body>
+	
+		<!-- Sticky Contact Button -->
+    <a href="#contact" class="sticky-contact-btn">
+        <span>Book Now</span>
+        <i class="fa-solid fa-calendar-days"></i>
+    </a>
+
+
+				<nav class="navbar">
+					<ul class="navlist">
+
+						<!-- LEFT SIDE -->
+						<li class="nav-left-container">
+							<a href="./homePage.html">
+								<img src="./images/logo.png" alt="Nemoris Logo">
+							</a>
+						</li>
+						
+						<li class="nav-item ASubmenu">
+							<a href="homePage.html" class="ici">Home</a>
+							<ul class="sub-menu">
+								<li><a href="./homePage.html#services">Our services</a></li>
+								<li><a href="./homePage.html#about">About Us</a></li>
+								<li><a href="./homePage.html#contact">Contact</a></li>
+							</ul>
+						</li>
+						
+						
+
+						<!-- RIGHT SIDE WITH SUBMENU -->
+						
+
+						<li class="nav-item">
+							<a href="nosVoyages.html">Our Travels</a>
+						</li>
+						
+						<li class="nav-item">
+							<a href="reservation.html">Reservation</a>
+						</li>
+
+						<li class="nav-item">
+							<a href="gallery.html">Our Gallery</a>
+						</li>
+
+						<li class="nav-item">
+							<a href="info.html">About US</a>
+						</li>
+						
+					</ul>
+				</nav>
+
+			
+			
+			<header>
+			<div class="title">
+			<h1>NEMORIS</h1>
+			<button class="button">Start your Journey</button>
+			</div>
+			</header>
+			
+			
+			<section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Not just a travel agency... Your future<br>Where Rarity Becomes Reality.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="./images/underWaterTown.jpg" alt="rich"/>
+                    </div>
+                    <div class="service-content">
+                        <h3>Exclusivity Pillar</h3>
+                        <p>From unique landscapes to luxurious hotels, Our exclusivity's type trip is made for you if you want to see and live things you never seen and lived before.</p>
+                        <a href="#contact" class="btn">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="images/Fontaine.jpg" alt="love"/>
+                    </div>
+                    <div class="service-content">
+                        <h3>Well-Being Pillar</h3>
+                        <p>Revitalize your skin with our unique expert facials and advanced treatments for a radiant complexion. Let all your problems and stress get out of you thanks to our personal detent programs with spa, therapeutic activities and anything you need</p>
+                        <a href="#contact" class="btn">Book Now</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="images/Fontaine1.jpg" alt="wellBeing"/>
+                    </div>
+                    <div class="service-content">
+                        <h3>Love Pillar</h3>
+                        <p>Professionnal makeup application for every occasion, enhancing your natural beauty. Impress your partner as if it is the first time you met. Live your love at its highest, with us</p>
+                        <a href="info.html" class="btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	
+			
+	
+	 <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>About Nemoris: Founded in 456 by Coralia Aura</h2>
+                <p>Welcome to Nemoris, the only gateway to Lemuria, a mystical underwater island hidden from the world for centuries. Tucked beneath the waves and protected by a natural air bubble formed by the perfect harmony of nature and time, Lemuria has long been a secret paradise, cherished by its original inhabitants.</p>
+                <p>Today, Alear Aethelred, our visionary CEO, has opened the doors of this enchanting realm to discerning travelers seeking experiences beyond imagination. At Nemoris, we specialize in curated journeys to this serene haven, where luxury, tranquility, and exclusivity are guaranteed. </p>
+                <p> Lemuria is divided into five mesmerizing regions... </p>
+                <a href="./info.html" class="btn">See more</a>
+            </div>
+        </div>
+    </section>
+	
+	
+	
+	
+	<section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-form">
+                <h2>Contact US</h2>
+                <form id="appointmentForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Your Phone" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="">Select a Service</option>
+                            <option value="hair">Love Pillar</option>
+                            <option value="skin"> Exclusivity Pillar</option>
+                            <option value="makeup">Well-Being Pillar</option>
+                            <option value="other">Other Services</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Any special requests?" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Book Appointment</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="info-item">
+                    <i class="fa-sharp fa-solid fa-location-dot"></i>
+                    <p>123 Lumiere Luxe District, City</p>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <p>info@lemuriaNumeris.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <p>Monday - Saturday: 9AM - 8PM<br>Sunday: 10AM - 5PM</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+			
+			
+			<footer>
+			<div class="containerBis">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="./homePage.html"><img src="images/logo.png" alt="Némoris Logo"/></a>
+                    <img src="images/logo-iutorsay.png" alt="IUT Logo" class="IUTOrsay"/>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="homePage.html">Home</a></li>
+                        <li><a href="reservation.html">Reservation</a></li>
+                        <li><a href="nosVoyages.html">Our Travels</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="info.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Bamazi Glory</a></li>
+                        <li><a href="#">Oukil Celia</a></li>
+                        <li><a href="#">Benjamin Hellouin De Menibus</a></li>
+                        <li><a href="#">Caroline Covas</a></li>
+                        <li><a href="./Rapport.pdf">Our Report</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Begin your Journey</h4>
+                    <form id="newsletterForm">
+                        <input type="email" placeholder="Your Email" required >
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 456 Nemoris your travel Agency. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+		</footer>
+	</body>
+</html>

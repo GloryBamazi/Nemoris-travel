@@ -1,0 +1,304 @@
+@charset "UTF-8";
+
+a:not(.navbar a) {
+    color: #DC98BD;
+    font-style:italic;
+	text-decoration:none;
+}
+
+/*------------------------------------Footer-----------------------------*/
+
+
+.images{
+	margin:20px auto 20px auto;
+	display:flex;
+	justify-content:space-evenly;
+}
+
+.images div{
+	margin:1rem;
+	background-color:white;
+	height:50%;
+	align-content:center;
+	display: flex;
+	flex-direction: column;
+	justify-content:center;
+	align-items:center;
+	flex-wrap:wrap;
+	align-content:center; 
+}
+
+.containerBis {
+    width: 100%;
+    max-width: 1200px;
+}
+
+
+footer{
+	background-color : white;			
+	padding: 0.5rem 1.5rem;
+	margin-top:20px;
+	overflow: hidden; 
+}
+
+.footer {
+    background-color: white;
+    color: #B6D8F2;
+    padding: 70px 0 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 50px;
+	
+}
+
+.footer-logo img {
+    width: auto;
+    /* margin-bottom: 20%; */
+	/* margin-left:20%; */
+	/* margin-top:20%; */
+	transition:all 0.3s ease;
+	height: 80px;
+    margin: 0 0 15px 0;  
+	
+}
+
+.footer-logo img:hover{
+	zoom:150%;
+}
+
+.footer-links h4, .footer-services h4, .footer-newsletter h4 {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.footer-links li,.footer-services li {
+    margin-bottom: 12px;
+}
+
+.footer-links a,.footer-services a {
+    font-size: 15px;
+    color: #344D59;
+	text-align:center;
+}
+
+.footer-links a:hover,.footer-services a:hover {
+    color: #9AC8EB;
+}
+
+.footer-links{
+	/* justify-content:center; */
+	/* margin:0 auto; */
+	/* justify-self:center; */
+	/* align-items:center; */
+	/* align-content:center; */
+	text-align:center;
+}
+
+.footer-services{
+	justify-content:center;
+	margin:0 auto;
+	justify-self:center;
+	align-items:center;
+	align-content:center;
+	text-align:center;
+}
+
+
+.footer-newsletter input {
+    max-width: 100%;
+	width:100%;
+    box-sizing: border-box;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 30px;
+    margin-bottom: 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+	border:2px solid #1C2942;
+}
+
+.footer-newsletter button {
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background-color: #5784BA;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+	max-width: 100%;
+	width:100%;
+    box-sizing: border-box;
+}
+
+.footer-newsletter{
+	box-sizing:border-box;
+	min-width: 220px; 
+	width: 100%;
+	padding: 10px;
+}
+
+.footer-newsletter button:hover {
+    opacity: 0.9;
+}
+
+.footer-bottom {
+    padding: 25px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #1C2942;
+}
+
+.legal-links a {
+    font-size: 14px;
+    color: #1C2942;
+    margin-left: 20px;
+}
+
+.legal-links a:hover {
+    color: #76CDCD;
+}
+
+
+.footer-logo .IUTOrsay{
+	width: 100%;
+    height: auto;
+    margin-top: 10px;
+}
+
+footer h4{
+	color:#427AA1;
+}
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 15px;
+}
+
+
+
+/*---------------------------Media Query -----------------------*/
+
+
+@media (max-width: 1175px) {
+    
+   .footer-newsletter input {
+		width: 100%;
+		padding: 7px 10px;
+		font-size: 10px;
+	}
+
+	.footer-newsletter button {
+		width: 100%;
+		padding: 10px;
+
+	}
+	
+	
+}
+
+
+@media (max-width: 1030px) {
+    
+	.footer-content {
+		grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+		gap: 20px;
+	}
+	
+}
+
+
+@media (max-width: 992px) {
+
+    .contact-section .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-info {
+        margin-top: 50px;
+    }
+	
+	.footer-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .legal-links {
+        margin-top: 15px;
+    }
+    
+    .legal-links a {
+        margin: 0 10px;
+    }
+	
+	.footer-content {
+		grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+		gap: 20px;
+	}
+	
+	.footer-newsletter input {
+		width: 100%;
+		padding: 7px 10px;
+		font-size: 10px;
+	}
+
+	.footer-newsletter button {
+		width: 100%;
+		padding: 10px;
+
+	}
+
+}
+
+
+@media (max-width:920px){
+	.footer-content {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .legal-links {
+        margin-top: 15px;
+    }
+    
+    .legal-links a {
+        margin: 0 10px;
+    }
+	
+	.footer-logo .IUTOrsay{
+		margin-top:0;
+		width:50%;
+		height:auto;
+	}
+	
+	
+}
+
+
